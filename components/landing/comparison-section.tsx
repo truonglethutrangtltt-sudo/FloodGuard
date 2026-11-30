@@ -50,7 +50,7 @@ export function ComparisonSection() {
     <section id="so-sanh" className="py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading
-          eyebrow="04 · Khác biệt & khả thi"
+          eyebrow="04 - khác biệt & khả thi"
           title="So với thiết bị thương mại hiện có"
           description="Điểm khác biệt cốt lõi: mọi bản tin đều được ký xác thực và hệ thống vận hành hoàn toàn không cần Internet."
         />

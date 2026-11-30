@@ -35,7 +35,7 @@ export function HmacSection() {
     <section id="xac-thuc" className="bg-secondary py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading
-          eyebrow="03.1 · Thuật toán xác thực"
+          eyebrow="03.1 - Thuật toán xác thực"
           title="HMAC-SHA256: chữ ký số cho từng bản tin cảnh báo"
           description="Chỉ thiết bị giữ đúng khóa bí mật mới tạo được chữ ký hợp lệ. Bất kỳ thay đổi nào trên bản tin, dù chỉ một bit, đều khiến chữ ký sai hoàn toàn."
         />

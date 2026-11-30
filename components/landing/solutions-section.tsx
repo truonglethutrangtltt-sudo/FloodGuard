@@ -28,7 +28,7 @@ export function SolutionsSection() {
     <section id="giai-phap" className="bg-secondary py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading
-          eyebrow="02 · Giải pháp cốt lõi"
+          eyebrow="02 - Giải pháp cốt lõi"
           title="Ba trụ cột của hệ thống"
           description="Kết hợp đo lường chính xác, mật mã học và truyền thông vô tuyến độc lập để tạo nên một chuỗi cảnh báo đáng tin cậy."
         />

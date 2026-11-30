@@ -23,7 +23,7 @@ export function ArchitectureSection() {
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading
           tone="dark"
-          eyebrow="03 · Kiến trúc hệ thống"
+          eyebrow="03 - Kiến trúc hệ thống"
           title="Luồng dữ liệu từ cảm biến đến còi báo động"
           description="Mỗi bản tin đều được ký ở nút gửi và xác minh ở nút nhận trước khi kích hoạt cảnh báo."
         />
