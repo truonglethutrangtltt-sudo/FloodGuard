@@ -27,7 +27,7 @@ export function TeamSection() {
     <section id="nhom" className="bg-secondary py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading
-          eyebrow="05 · Nhóm thực hiện"
+          eyebrow="05 - Nhóm thực hiện"
           title="Nhóm 26NS — VKU"
           description="Trường Đại học Công nghệ Thông tin và Truyền thông Việt - Hàn, Khoa Kỹ thuật Máy tính và Điện tử."
         />
