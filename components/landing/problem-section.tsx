@@ -28,7 +28,7 @@ export function ProblemSection() {
     <section id="van-de" className="py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading
-          eyebrow="01 · Đặt vấn đề"
+          eyebrow="01 - Đặt vấn đề"
           title="Hai thách thức lớn trong mùa mưa lũ miền Trung"
           description="Khi thiên tai xảy ra, người dân cần thông tin cảnh báo vừa kịp thời vừa đáng tin cậy — nhưng cả hai điều đó đều đang bị đe dọa."
         />
