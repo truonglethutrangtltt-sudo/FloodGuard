@@ -4,10 +4,10 @@ import { SectionHeading } from './section-heading'
 /* Phân công nhiệm vụ — chỉnh sửa theo thực tế của nhóm */
 const members = [
   { name: 'Trương Lê Thu Trang', role: 'Trưởng nhóm', task: 'Điều phối dự án, tổng hợp báo cáo' },
-  { name: 'Võ Duy Thành', role: 'Thành viên', task: 'Lập trình ESP32 & cảm biến HC-SR04' },
-  { name: 'Đoàn Ngọc Thảo Nguyên', role: 'Thành viên', task: 'Thuật toán xác thực HMAC-SHA256' },
-  { name: 'Tô Nhật Tài', role: 'Thành viên', task: 'Truyền thông ESP-NOW / LoRa' },
-  { name: 'Nguyễn Văn Khánh Quân', role: 'Thành viên', task: 'Mô phỏng Wokwi & kiểm thử' },
+  { name: 'Võ Duy Thành', role: 'Thành viên', task: 'Thuật toán xác thực HMAC-SR04' },
+  { name: 'Đoàn Ngọc Thảo Nguyên', role: 'Thành viên', task: 'Thiết kế poster' },
+  { name: 'Tô Nhật Tài', role: 'Thành viên', task: 'Lập trình ESP32' },
+  { name: 'Nguyễn Văn Khánh Quân', role: 'Thành viên', task: 'Kịch bản video' },
 ]
 
 const future = [
