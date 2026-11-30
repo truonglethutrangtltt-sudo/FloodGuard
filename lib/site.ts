@@ -6,6 +6,7 @@ export const NAV_ITEMS = [
   { href: '#van-de', label: 'Đặt vấn đề' },
   { href: '#giai-phap', label: 'Giải pháp' },
   { href: '#kien-truc', label: 'Kiến trúc' },
+  { href: '#xac-thuc', label: 'Xác thực' },
   { href: '#so-sanh', label: 'So sánh' },
   { href: '#nhom', label: 'Nhóm' },
 ]
